@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Kaveri Store</title>
+<style>
+body{font-family:Arial; text-align:center; background:#fff0f5;}
+h1{color:#d63384;}
+.box{background:white; margin:15px; padding:15px; border-radius:15px;}
+button{background:#d63384; color:white; border:none; padding:10px 20px; border-radius:10px;}
+img{width:200px; border-radius:10px;}
+#cart{background:#d63384; color:white; padding:10px; border-radius:10px; font-weight:bold;}
+</style>
+</head>
+<body>
+<h1>🌸 Kaveri Store 🌸</h1>
+<p id="cart">🛒 Cart: 0 vastu</p>
+
+<div class="box">
+<img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400">
+<h3>👗 Kurti</h3>
+<p>Kimmat: ₹499</p>
+<button onclick="add()">Add to Cart</button>
+</div>
+
+<div class="box">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400">
+<h3>👚 Top</h3>
+<p>Kimmat: ₹299</p>
+<button onclick="add()">Add to Cart</button>
+</div>
+
+<div class="box">
+<img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400">
+<h3>👖 Jeans</h3>
+<p>Kimmat: ₹799</p>
+<button onclick="add()">Add to Cart</button>
+</div>
+
+<script>
+let count = 0;
+function add(){
+count = count + 1;
+document.getElementById("cart").innerHTML = "🛒 Cart: " + count + " vastu";
+alert("Cart madhe add zala! 🎉");
+}
+</script>
+</body>
+</html>
